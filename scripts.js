@@ -9,12 +9,8 @@ for (i = 0; i < acc.length; i++) {
 
     //Alternar entre ocultar e mostrar o painel ativo 
     var panel = this.nextElementSibling;
-    if (panel.style.display === "block") {
-      panel.style.display = "none";
-      
-    } else {
-      // panel.style.display = "block";
-      panel.classList.toggle("painel-aberto")
-    }
+    panel.classList.toggle("painel-aberto");
+    // Remove inline style to avoid conflicts
+    panel.style.display = "";
   });
 }
